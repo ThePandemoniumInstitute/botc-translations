@@ -60,23 +60,53 @@
         "title": "Aliĝi al ĉi tiu ludo benzonas nunabonan"
       },
       "travellers": {
+        "label": "Vojaĝantoj",
+        "title": "Ĉu vojaĝantoj permasas en ĉi tiu ludsesion",
+        "value_0": "Malnepra",
         "value_1": "Jes",
         "value_2": "Ne"
       }
-    }
+    },
+    "terms_of_use": "Kondiĉoj de Uzado",
+    "title": "Sango en la Horloĝturo Interreta",
+    "trademark": "\"Sango en la Horloĝturo\" estas varmarkon de Steven Medway kaj La Pandemonium Institute.",
+    "unnamed_user": "Nenama uzanto"
   },
   "grimoire": {
     "abilities": {
-      "open-eyes": "Malfermu/Fermu Okulojn"
+      "distribute-roles": "Disdonu Rolojn",
+      "ghost-votes": "Redonu Mortvoĉojn",
+      "grimoire": "Vidigu Magilibron",
+      "open-eyes": "Malfermu/Fermu Okulojn",
+      "pointing": "Elektru Ludanton"
     },
     "demon": "Demono|Demonoj",
     "fabled": "Fablaro|Fablaroj",
+    "loric": "Legendaro|Legendaroj",
+    "minion": "Pekhelpisto|Pekhelpistoj",
+    "outsider": "Eksterulo|Eksteruloj",
     "phases": {
       "day": "Unua Tago|Tago {n}",
       "end": "Inter ludoj",
       "first_night": "Unua Nokto",
-      "night": "Unua Nokto|Nokto {n}"
+      "grim_reveal": "Magilibro revalacio",
+      "night": "Unua Nokto|Nokto {n}",
+      "other_nights": "Aliaj Noktoj",
+      "start": "Preparas Nokton 1"
     },
-    "players": "Ludantoj"
+    "player": "Ludanto {0}",
+    "players": "Ludantoj",
+    "seat": "Seĝo {0}",
+    "shroud": "Mortkovrilo",
+    "storyteller": "Rakontisto {0}",
+    "storytellers": "la Rakontistoj",
+    "token": "Signalo",
+    "townsfolk": "Vilaĝano|Vilaĝanoj",
+    "traveller": "Vojaĝanto|Vojaĝantoj"
+  },
+  "main-menu": {
+    "cast_vote": "Voĉu",
+    "change_icon": "Alklaki por sanĝiĝi piktogramo",
+    "char_sheet": "Rolisto"
   }
 }
