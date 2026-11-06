@@ -3,7 +3,7 @@
     "account-levels": {
       "free": "Senkosta",
       "patreon-demon": "Demona nivelo",
-      "patreon-minion": "Pekhelpanta nivelo",
+      "patreon-minion": "Pekhelpista nivelo",
       "patreon-townsfolk": "Vilaĝana nivelo",
       "special-free": "Senpaga",
       "special-moderator": "Kontrolanto",
@@ -17,9 +17,14 @@
     "button_continue": "Daŭrigu",
     "button_deny": "Malpermesu",
     "button_logout": "Elsalutu",
-    "button_search": "Traserĉu",
+    "button_search": "Serĉu",
     "button_send": "Sendu",
     "cookie_policy": "Kuketaj Politiko",
+    "cosmetics": {
+      "avatars": "Avataro|Avataroj",
+      "borders": "Nombordero|Nomborderoj",
+      "emotes": "Mienvinjeto|Mienvinjetoj"
+    },
     "moderation_policy": "Kontrolara Politiko",
     "privacy_policy": "Privateca Politiko",
     "session-tags": {
@@ -32,16 +37,27 @@
       },
       "difficulty": {
         "label": "Komplikeco",
-        "title": "La atenda sperteco de la ludantoj en ĉi tiu ludsesion"
+        "title": "La atenda sperteco de la ludantoj en ĉi tiu ludsesion",
+        "value_0": "Mezula",
+        "value_1": "Malnovula",
+        "value_2": "Novula"
       },
       "grimoire": {
+        "label": "Alireblo pri Magilibro",
+        "title": "Ĉu spektantoj recevas alireblon al la Magilibron",
         "value_0": "Petu",
         "value_1": "Jes",
         "value_2": "Ne"
       },
       "streaming": {
+        "label": "Ludo Estas Elsendan / Retnotan",
+        "title": "La ludsesio elsendos / retnotos",
         "value_0": "Ne",
         "value_1": "Jes"
+      },
+      "subscription": {
+        "label": "Abono Bezonata",
+        "title": "Aliĝi al ĉi tiu ludo benzonas nunabonan"
       },
       "travellers": {
         "value_1": "Jes",
