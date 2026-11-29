@@ -186,6 +186,7 @@
         "avatar_pixel": "La imatge és massa gran. Reduïu-la a menys de 4.000 × 4.000 píxels abans de tornar-la a penjar.",
         "avatar_size": "El fitxer és massa gran. Torneu-ho a provar amb una imatge de menys de 5 MB.",
         "avatar_type": "No s’ha reconegut el fitxer com a imatge.",
+        "block_duplicate_text": "Aquest usuari ja és a la llista d’usuaris blocats.",
         "block_text": "S’ha produït un error en actualitzar la llista d’usuaris blocats.",
         "block_title": "Error en actualitzar la llista d’usuaris blocats",
         "bluffs": "Error en actualitzar les coartades",
@@ -205,6 +206,7 @@
         "eyes_close": "No es poden tancar els ulls",
         "eyes_open": "No es poden obrir els ulls",
         "friend_add_text": "No s’ha pogut afegir aquest usuari a la llista d’amics. Motiu: {0}",
+        "friend_duplicate_text": "Aquest usuari ja és a la llista d’amics o de sol·licituds d’amistat.",
         "friend_text": "S’ha produït un error en actualitzar la llista d’amics.",
         "friend_title": "Error en actualitzar la llista d’amics",
         "generic": "S’ha produït un error",
@@ -333,6 +335,8 @@
     },
     "friends": {
       "accept_invitation": "Accepta la invitació",
+      "add_block_text": "Introduïu l’identificador d’un usuari de l’aplicació per a afegir-lo a la llista d’usuaris blocats:",
+      "add_block_title": "Bloca un usuari",
       "add_friend_placeholder": "Identificador d’usuari de l’aplicació",
       "add_friend_text": "Introduïu l’identificador d’un usuari de l’aplicació per a enviar-li una sol·licitud d’amistat:",
       "add_friend_title": "Afegeix un amic",
@@ -357,10 +361,17 @@
       "remove_friend_text": "Segur que voleu eliminar aquest usuari de la llista d’amics?",
       "remove_friend_title": "Elimina {0} de la llista d’amics",
       "requested_on": "sol·licitud enviada el {0}",
+      "status_dnd": "No em molesteu",
+      "status_dnd_explanation": "No rebreu notificacions dels amics.",
+      "status_invisible": "Invisible",
+      "status_invisible_explanation": "No us mostrareu en línia als amics ni rebreu notificacions dels amics.",
+      "status_online": "En línia",
+      "status_online_explanation": "Rebreu notificacions i els amics us veuran en línia.",
       "tab_blocked": "Usuaris blocats ({0})",
       "tab_friends": "Amics ({0})",
       "tab_requests": "Sol·licituds pendents ({0})",
-      "title": "Llistes d’amics"
+      "title": "Llistes d’amics",
+      "title_block": "Llista d’usuaris blocats"
     },
     "npc": {
       "title": "Afegeix un personatge no jugador"
