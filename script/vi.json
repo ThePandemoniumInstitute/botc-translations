@@ -118,6 +118,12 @@
   "name": "Tên",
   "new-bootlegger-rule": "Luật bootlegger mới …",
   "new-script": "Kịch Bản Mới",
+  "preview": {
+    "tweaks": {
+      "custom-icon-position": "Vị Trí Biểu Tượng Tự Chế",
+      "custom-icon-size": "Kích Cỡ Biểu Tượng Tự Chế"
+    }
+  },
   "print": {
     "ios": "Việc in từ thiết bị iOS hiện đang chưa được hỗ trợ. Bạn có thể thử, nhưng nó có thể sẽ không được đẹp.",
     "not-first-night": "* Trừ đêm đầu tiên",
@@ -137,6 +143,7 @@
   "search-character": "Tìm nhân vật …",
   "search-names": "Tìm tên",
   "settings": {
+    "advanced-heading": "Tùy Chọn Nâng Cao",
     "allow-external-images": "Cho Phép Ảnh Ngoài",
     "bloodstar-image-correction": "Chỉnh Sửa Ảnh Từ Bloodstar",
     "bloodstar-image-correction-explanation": "Biểu tượng mà bloodstar.xyz tạo ra có độ lệch nhỏ về bên trên, nên nó cũng chưa được ở trung tâm. Cho phép cài đặt này sẽ bù trừ cho độ lệch đó.",
@@ -151,7 +158,7 @@
     "language-select-heading": "Lựa Chọn Ngôn Ngữ",
     "print-columns": "In Cột",
     "print-compact-night-sheet": "Tờ Ban Đêm Gọn",
-    "print-options-heading": "Tùy Chỉnh In",
+    "print-options-heading": "Tùy Chọn In",
     "print-player-count-table": "Hiện Bảng Số Người Chơi",
     "script-heading": "Tủy Chỉnh Kịch Bản",
     "script-type": "Loại Kịch Bản",
