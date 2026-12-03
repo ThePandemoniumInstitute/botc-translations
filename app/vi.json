@@ -69,7 +69,7 @@
   "grimoire": {
     "abilities": {
       "distribute-roles": "Phát Vai Trò",
-      "ghost-votes": "Trả Phiếu người chết",
+      "ghost-votes": "Trả Phiếu Chết",
       "grimoire": "Cho xem Cấm thư",
       "open-eyes": "Mở/Nhắm Mắt",
       "pointing": "Chọn Người Chơi"
@@ -197,8 +197,8 @@
         "loading_title": "Lỗi tải dữ liệu ứng dụng",
         "missing_edition": "Phiên dùng này có một phiên bản không tìm thấy.",
         "missing_edition_title": "Lỗi tải phiên bản",
-        "missing_roles": "Phiên dùng này có chứa các nhân vật tùy chỉnh không tìm thấy. Vui lòng tải chúng trước khi tham gia! Nhân vật còn thiếu: {0}",
-        "missing_roles_title": "Lỗi tải nhân vật tùy chỉnh",
+        "missing_roles": "Phiên dùng này có chứa các nhân vật tùy chọn không tìm thấy. Vui lòng tải chúng trước khi tham gia! Nhân vật còn thiếu: {0}",
+        "missing_roles_title": "Lỗi tải nhân vật tự chế",
         "move_player": "Không thể di chuyển người chơi",
         "npcs": "Lỗi cập nhật NPC",
         "offline": "Máy chủ có vẻ như đang ngoại tuyến",
@@ -273,16 +273,16 @@
       "button_url": "URL",
       "clear_description": "Việc này sẽ dọn sạch Cấm thư và token ghi chú cho bạn và tất cả mọi người. Bạn chắc không?",
       "clear_title": "Dọn sạch Cấm thư và Token Ghi chú",
-      "custom_placeholder": "URL Kịch bản Tự làm",
+      "custom_placeholder": "URL Kịch bản Tùy Chọn",
       "custom_text": "Nhập URL đến tập custom-script.json",
-      "custom_title": "Tải Kịch bản Tự làm",
+      "custom_title": "Tải Kịch bản Tùy Chọn",
       "difficulty": "Độ khó:",
       "difficulty_beginner": "Mới chơi",
       "difficulty_intermediate": "Trung bình",
       "difficulty_various": "Khác nhau",
       "error_character": "Quá nhiều nhân vật",
       "error_character_text": "Kịch bản này có hơn 200 nhân vật - hãy loại bỏ một số nhân vật.",
-      "error_custom": "Lỗi tải kịch bản tự làm",
+      "error_custom": "Lỗi tải kịch bản tùy chọn",
       "error_loading": "Một số nhân vật không thể tải lên; {0}",
       "error_script": "Kịch bản không hợp lệ",
       "error_script_text": "Kịch bản này đã tải nhưng chứa một số vấn đề. Điều này thường có nghĩa là có một số dòng không nên ở đó, dựa theo mô hình JSON Kịch Bản Tự Làm chính thống.",
@@ -293,7 +293,7 @@
       "theme": "Chủ đề:",
       "theme_generic": "Chủ đề chung:",
       "title": "Chọn thể loại:",
-      "upload_custom": "Tải JSON Kịch Bản Tự Làm"
+      "upload_custom": "Tải JSON Kịch Bản Tùy Chọn"
     },
     "npc": {
       "title": "Thêm một Người Chơi Giả (NPC)"
@@ -343,10 +343,10 @@
       "css_apply": "Áp Dụng Quy Tắc Tùy Chỉnh CSS?",
       "css_confirm": "Tôi biết tôi đang làm gì, cho tôi thay đổi hình ảnh phần mềm của tôi",
       "css_confirm2": "Hãy xác nhận rằng bạn muốn giữ thay đổi CSS Tùy Chỉnh. Ngược lại, nó sẽ đươc tự động vô hiệu hóa.",
-      "css_text": "Bạn có thể thay đổi giao diện của phần mềm ở đây bằng việc nhập URL tới tệp CSS Tùy Chỉnh hoặc trực tiếp mã CSS. The Pandemonium Institute sẽ không chịu trách nhiệm với mã CSS được cấp bởi người dùng khác. Tải mã CSS độc hại có thể phá phần mềm của bạn!",
-      "css_title": "Nhập CSS Tùy chỉnh",
+      "css_text": "Bạn có thể thay đổi giao diện của phần mềm ở đây bằng việc nhập URL tới tệp CSS Tùy Chọn hoặc trực tiếp mã CSS. The Pandemonium Institute sẽ không chịu trách nhiệm với mã CSS được cấp bởi người dùng khác. Tải mã CSS độc hại có thể phá phần mềm của bạn!",
+      "css_title": "Nhập CSS Tùy Chọn",
       "image_text": "Bạn có chắc bạn muốn chấp nhận ảnh tủy chỉnh không? Tác giả của tệp kịch bản độc hại có thể theo dõi địa chỉ IP bằng cách này. The Pandemonium Institute không thể kiểm soát ảnh được cung cấp bởi người dùng khác trên phần mềm.",
-      "image_title": "Cho phép ảnh tùy chỉnh",
+      "image_title": "Cho phép ảnh tùy chọn",
       "nomination": {
         "regular": {
           "text": "Mọi người có thể nói tùy thích.",
@@ -372,7 +372,7 @@
       "setting_colorblind": "Chế Độ Mù Màu: {0}",
       "setting_condense": "Thu Gọn Bảng Nhân Vật",
       "setting_cosmetics": "Hiện Cosmatic của Người Chơi",
-      "setting_css": "Luật CSS Tùy Chỉnh",
+      "setting_css": "Luật CSS Tùy Chọn",
       "setting_css_label": "Nhập Luật CSS Tùy Chỉnh",
       "setting_echo_cancellation": "Loại Bỏ Tiếng Vang",
       "setting_english": "Hiện Thêm Tên Tiếng Anh Của Nhân Vật",
@@ -543,7 +543,7 @@
       "title_st": "Người kể chuyện đánh thức bạn:",
       "warning_dead": "Người này đã chết.",
       "warning_droison": "Người này bị say rượu / trúng độc.",
-      "warning_vortox": "Chức năng của Dân làng cho thông tin sai."
+      "warning_vortox": "Năng lực của Dân làng cho thông tin sai."
     },
     "update": {
       "bugfix": "Sửa Bug",
@@ -748,7 +748,7 @@
     },
     "lobby": {
       "bootlegger_title": "Chú ý!",
-      "bootlegger_warning": "Phiên này đang sử dụng Truyền Thuyết Bootlegger, có nghĩa là nó có luật tự chọn và nhân vật ngoài bản phát hành chính thức, và phù hợp hơn với người chơi gạo cội.\nNếu bạn mới với Blood on the Clocktower, chúng tôi gợi ý là bạn làm quen với luật và nhân vật tiêu chuẩn trước, với một trong số các kịch bản cơ bản. Trouble Brewing là kịch bản hoàn hảo cho trải nghiệm đầu tiên với trò chơi.\nDù thể nào thì chào mừng - chúng tôi vui mừng vì bạn ở đây\nBạn có chắc là bạn muốn tham gia phiên trò chơi này không?",
+      "bootlegger_warning": "Phiên này đang sử dụng Truyền Thuyết Bootlegger, có nghĩa là nó có luật tự chế và nhân vật ngoài bản phát hành chính thức, và phù hợp hơn với người chơi gạo cội.\nNếu bạn mới với Blood on the Clocktower, chúng tôi gợi ý là bạn làm quen với luật và nhân vật tiêu chuẩn trước, với một trong số các kịch bản cơ bản. Trouble Brewing là kịch bản hoàn hảo cho trải nghiệm đầu tiên với trò chơi.\nDù thể nào thì chào mừng - chúng tôi vui mừng vì bạn ở đây\nBạn có muốn tham gia phiên trò chơi này không?",
       "button_create_game": "Tạo Trò Chơi",
       "button_help": "Giúp",
       "button_join_game": "Tham Gia Trò Chơi Riêng Tư",
