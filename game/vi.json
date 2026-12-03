@@ -4,7 +4,8 @@
       "description": "...là bản giao hưởng chết chóc. Ác Quỷ có thể ra tay nhiều lần mỗi đêm, và lũ Tay Sai cũng tham gia vũ điệu chết chóc đó. Người tốt có thể chấp nhận rủi ro lớn để thu thập thông tin đáng tin cậy, nhưng trong quá trình đó, họ có thể vô tình sát hại chính đồng đội của mình. May thay, có rất nhiều cách để giữ cho người chơi sống sót lâu hơn cả 'hạn sử dụng' của họ. Nhưng nếu phe tốt không thể xác đinh Tay Sai và Ác Quỷ nào đang hiện diện, sự diệt vong là gần như chắc chán."
     },
     "custom": {
-      "description": "Để chơi kịch bản tự làm, bạn cần chọn các nhân vật bạn muốn chơi bằng Công Cụ Tạo Kịch Bản chính thức, tải tệp \"custom-list.json\" lên trực tiếp hoặc nhập URL chứa file JSON. Ngoài ra, bạn cũng có thể kéo và thả tệp kịch bản lên màn hình này hoặc dán JSON từ clipboard của bạn."
+      "description": "Để chơi kịch bản tự làm, bạn cần chọn các nhân vật bạn muốn chơi bằng Công Cụ Tạo Kịch Bản chính thức, tải tệp \"custom-list.json\" lên trực tiếp hoặc nhập URL chứa file JSON. Ngoài ra, bạn cũng có thể kéo và thả tệp kịch bản lên màn hình này hoặc dán JSON từ clipboard của bạn.",
+      "name": "Kịch Bản Tùy Chọn"
     },
     "snv": {
       "description": "...là kịch bản điên rồ nhất trong 3 bộ kịch bản cơ bản. Nhân vật tốt có thông tin tuyệt vời hàng đêm. Nhưng phe xấu lại vô cùng biến hóa, đáng gờm và có khả năng gây ra sự hỗn loạn cực lớn. Những nhân vật đổi phe. Những người chơi đổi nhân vật. Ngay cả phe xấu cũng có thể mất dấu ai là ai. Đây cũng là lần đầu tiên cơ chế Điên loạn xuất hiện, thứ sẽ gây ra đủ mọi loại rắc rối và làm đảo lộn mọi tính toán của người chơi.",
