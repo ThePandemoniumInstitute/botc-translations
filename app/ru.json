@@ -329,6 +329,7 @@
       "status_dnd": "Не беспокоить",
       "status_dnd_explanation": "Не получать уведомления от друзей.",
       "status_invisible": "Невидимка",
+      "status_invisible_explanation": "Не показываться в сети для друзей и не получать уведомления от них.",
       "status_online": "В сети",
       "status_online_explanation": "Получать уведомления и показываться друзьям как в сети.",
       "tab_friends": "Друзья ({0})",
@@ -1155,7 +1156,7 @@
     "registration": "Регистрация",
     "statistics": "Статистика",
     "stats": {
-      "edition": "Наиболее часто играемые\nнаборы",
+      "edition": "Наиболее частые\nнаборы",
       "homebrew": "Homebrew Роль",
       "loading": "Загружаем статистику...",
       "none": "Нет",
