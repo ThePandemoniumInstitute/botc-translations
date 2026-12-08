@@ -232,7 +232,7 @@
         "relation_meta_title": "Oppdatering av bruker feilet",
         "remove_player": "Kan ikke fjerne spiller",
         "remove_storyteller": "Feil ved fjerning av forteller",
-        "request_grim": "Kan ikke be om Svarteboken",
+        "request_grim": "Kan ikke be om svartebok",
         "running": "Feil ved endring av spilltilstand",
         "sending_roles": "Feil ved sending av roller",
         "server2_text": "Forbindelsen til spillserveren ble brutt, prøver å koble til igjen…\nFeilmelding: {0}",
