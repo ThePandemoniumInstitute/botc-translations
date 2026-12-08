@@ -43,7 +43,7 @@
         "value_2": "Nybegynnere"
       },
       "grimoire": {
-        "label": "Grimoire-tilgang",
+        "label": "Svartebokstilgang",
         "title": "Hvorvidt tilskuere har tilgang til Grimoire",
         "value_0": "Spør",
         "value_1": "Ja",
