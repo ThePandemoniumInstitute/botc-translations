@@ -308,7 +308,7 @@
       "button_paste": "Lim inn",
       "button_upload": "Last opp",
       "button_url": "URL",
-      "clear_description": "Dette vil tømme Svarteboken for alle brikker for deg og alle andre. Er du sikker?",
+      "clear_description": "Dette tømmer Svarteboka for alle brikker for deg selv og alle andre. Er du sikker?",
       "clear_title": "Tøm Svarteboken og påminnelsesbrikker",
       "custom_placeholder": "URL til eget manuskript",
       "custom_text": "Skriv inn URL-en til en custom-script.json-fil",
