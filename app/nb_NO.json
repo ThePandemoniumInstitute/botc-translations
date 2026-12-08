@@ -133,7 +133,7 @@
     "notifications": "Varsler",
     "npcs": "Legg til statister",
     "prompt_clear_player": "Er du sikker på at du vil fjerne alle spilleres roller og påminnelsesbrikker?",
-    "prompt_clear_st": "Dette vil tømme Svarteboken for alle brikker for deg og alle andre. Er du sikker?",
+    "prompt_clear_st": "Dette vil tømme Svarteboka for alle brikker for deg og alle andre. Er du sikker?",
     "prompt_clear_title": "Tøm Svarteboken og påminnelsesbrikker",
     "prompt_timer_text": "Velg lengde og (valgfritt) navn på nedtellingen:",
     "prompt_timer_title": "Start en nedtelling",
