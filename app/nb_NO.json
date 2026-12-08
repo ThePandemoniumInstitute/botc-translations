@@ -44,7 +44,7 @@
       },
       "grimoire": {
         "label": "Svartebokstilgang",
-        "title": "Hvorvidt tilskuere har tilgang til Grimoire",
+        "title": "Hvorvidt tilskuere har tilgang til Svarteboka",
         "value_0": "Spør",
         "value_1": "Ja",
         "value_2": "Nei"
