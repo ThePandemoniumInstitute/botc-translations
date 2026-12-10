@@ -241,7 +241,8 @@
         "server_title": "Rozłączono z serwerem gry",
         "session": "Błąd przy tworzeniu sesji gry",
         "session_banned": "Twoje konto zostało zablokowane.",
-        "session_full": "Ta sesja ma już 25 użytkowników.",
+        "session_email": "Musisz potwierdzić swój email zanim zaczniesz grać.",
+        "session_full": "Ta sesja ma już 25 darmowych użytkowników.",
         "session_general": "Błąd przy połączeniu z sesją.",
         "session_join": "Nie można dołączyć do gry",
         "session_locked": "Ta sesja została zablokowana.\nTylko siedzący gracze i Bajarze mogą dołączyć.",
@@ -771,13 +772,18 @@
       "error_other": "Coś poszło nie tak: {0}. Proszę spróbować ponownie.",
       "error_pending": "Nieprawidłowy kod. Proszę spróbować ponownie.",
       "error_restart": "Osiągnięto maksymalną liczbę prób. Proszę wprowadzić swój numer telefonu ponownie.",
+      "error_too_new": "Aby zapobiec nadużyciom, weryfikacja telefoniczna jest dostępna tylko dla kont starszych niż 3 dni lub takich które ukończyły 3 gry. Spróbuj ponownie później.",
+      "error_unavailable": "Weryfikacja telefoniczna jest chwilowo niedostępna. Spróbuj ponownie później.",
+      "error_unverified": "Prosimy najpierw zweryfikować swój email zanim zweryfikujemy twój numer telefonu.",
       "phone": "Numer Telefonu",
       "success": "Weryfikacja udana! Można zamknąć to okno.",
       "text_body": "Wprowadzamy weryfikację SMS dla kont które dołączają {0} aby pomóc chronić tą energetyczną, pełną szacunku społeczność, która czyni Blood on the Clocktower tak wyjątkową. Pomimo, iż wielu graczy udziela się już na rzecz tej fantastycznej atmosfery, ten krok pomoże nam powziąć szybkie i odpowiednie kroki gdy zostanie ona naruszona. Nie wpłynie to na prywatne gry.",
       "text_body2": "gry publiczne",
       "text_footer": "Numery telefonów są przechowywane w sposób uniemożliwiający ich odzyskanie.",
       "text_title": "Dlaczego jest to potrzebne?",
-      "title": "Weryfikacja Konta"
+      "title": "Weryfikacja Konta",
+      "too_new": "Aby zapobiec nadużyciom, weryfikacja telefoniczna jest dostępna tylko dla kont starszych niż 48 godzin. Spróbuj ponownie za {0}.",
+      "too_new_hours": "1 godzinę|{n} godzin"
     },
     "votehistory": {
       "clear": "Wyczyść historię głosowania",
@@ -1023,6 +1029,7 @@
       "email_success": "E-mail wysłany.",
       "error_429": "Poczekaj {0} sekund przed ponowną próbą.",
       "error_disposable": "Jednorazowych adresów e-mail nie można używać do weryfikacji konta.",
+      "error_no_code": "Ten kod nie jest już ważny. Poproś o nowy kod.",
       "error_verified": "Już zweryfikowane",
       "error_wrong": "Nieprawidłowy kod, spróbuj ponownie.",
       "link": "Możesz zmienić to tutaj."
