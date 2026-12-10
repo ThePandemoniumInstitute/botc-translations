@@ -765,7 +765,6 @@
       "code_sent": "Kod został wysłany na twój numer telefonu, wprowadź go aby zweryfikować swoje konto!",
       "country_code": "Kierunkowy Kraju",
       "error_402": "Jednorazowe numery telefonów nie mogą być używane do weryfikacji konta.",
-      "error_403": "Ten numer jest już używany przez innego użytkownika. Jeżeli uważasz, że to pomyłka, skontaktuj się z nami pod {0}.",
       "error_404": "Próba weryfikacji się przedawniła albo się nie powiodła. Spróbuj ponownie.",
       "error_assigned": "Ten numer już jest używany przez innego użytkownika, proszę podać inny numer telefonu.",
       "error_cooldown": "Osiągnięto maksymalną liczbę prób. Proszę poczekać co najmniej {0} minut przed następną próbą.",

@@ -571,7 +571,6 @@
       "code_sent": "Kód bol zaslaný na vaše telefónne číslo, prosím zadajte ho na overenie vášho účtu!",
       "country_code": "Kód Krajiny",
       "error_402": "Jednorázové telefónne čísla nemôžu byť použité pre overenie účtu.",
-      "error_403": "Toto telefónne číslo je už využívané iným užívateľom. Ak si myslíte, že to nie je správne, prosím kontaktuje nás na {0}.",
       "error_404": "Pokus o overenie vypršal alebo nie je platný. Prosím skúste to znova.",
       "error_assigned": "Toto telefónne číslo je už pridelené inému užívateľovi, prosím použijte iné telefónne číslo.",
       "error_cooldown": "Dosiahli ste maximálny počet pokusov. Prosím počkajte aspoň {0} minút pred skúšaním znova.",

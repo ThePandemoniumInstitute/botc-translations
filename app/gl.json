@@ -587,7 +587,6 @@
       "code_sent": "Enviouse un código ao teu número de teléfono, por favor introdúceo para verificar a túa conta!",
       "country_code": "Código de País",
       "error_402": "Non se poden utilizar números de teléfono desbotables para verificación de conta.",
-      "error_403": "Este número de teléfono xa está sendo utilizado por outro usuario. Se crees que isto é un erro, por favor contáctanos a través de {0}.",
       "error_404": "O intento de verificación caducou ou é inválido. Por favor inténtao de novo.",
       "error_assigned": "Este número de teléfono xa está asignado a outro usuario, por favor utiliza un número de teléfono diferente.",
       "error_cooldown": "Alcanzaches o número máximo de intentos. Por favor espera polo menos {0} antes de volver a tentar.",

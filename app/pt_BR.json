@@ -755,7 +755,6 @@
       "code_sent": "Um código foi enviado para o seu número de telefone. Insira-o para verificar sua conta!",
       "country_code": "Código de país",
       "error_402": "Números de telefone descartáveis não podem ser usados para verificação de conta.",
-      "error_403": "Este número de telefone já está em uso por outro usuário. Se acha que isso é um engano, entre em contato conosco em {0}.",
       "error_404": "A tentativa de verificação expirou ou é inválida. Tente novamente.",
       "error_assigned": "Este número de telefone já está atribuído a outro usuário. Use um número diferente.",
       "error_cooldown": "Você atingiu o número máximo de tentativas. Aguarde pelo menos {0} minutos antes de tentar novamente.",

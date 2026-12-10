@@ -663,7 +663,6 @@
       "code_sent": "Koda je bila poslana na tvojo telefonsko številko, prosim, vpiši jo, da potrdiš svoj račun!",
       "country_code": "Klicna koda države",
       "error_402": "Začasne telefonske številke ne smejo biti uporabljene za preverjanje uporabniškega računa.",
-      "error_403": "Ta telefonska številka je že v uporabi. Če mislite, da je prišlo do napake, nas kontaktirajte na {0}.",
       "error_404": "Poskus potrditve ni več na voljo. Prosim, poskusite še enkrat.",
       "error_assigned": "Ta telefonska številka je že v uporabi. Prosim, uporabite drugo telefonsko številko.",
       "error_cooldown": "Doseženo je bilo največje število poskusov. Prosim, počakajte vsaj {0} minut, preden ponovno poskusite.",

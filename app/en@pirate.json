@@ -695,7 +695,6 @@
       "code_sent": "We sent ye some numbers to yer cabin, tell us them so as we can trust that ye be real!",
       "country_code": "Flag o' yer realm",
       "error_402": "There be something wrong wi' yer cabin, do you have one for the long haul?",
-      "error_403": "Yer cabin be assigned to another pirate! If we be befuddled, tell us at {0}.",
       "error_404": "Yer numbers be wrong or too old. We'll give ye another go.",
       "error_assigned": "Yer cabin belongs to another pirate, pick another cabin.",
       "error_cooldown": "Avast! Ye be trying our patience. Ye best wait {0} moments and we can talk again.",

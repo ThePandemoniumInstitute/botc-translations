@@ -760,7 +760,6 @@
       "code_sent": "Ein Code wurde per SMS an deine Telefonnummer geschickt. Bitte gib ihn ein, um deinen Account zu verifizieren.",
       "country_code": "Landesvorwahl",
       "error_402": "Einweg-Telefonnummern können nicht für die Account-Verifizierung verwendet werden.",
-      "error_403": "Diese Telefonnummer wird bereits von einem anderen Benutzer verwendet. Sollte es sich dabei um einen Fehler handeln, schreib uns bitte eine E-Mail an {0}.",
       "error_404": "Die Verifizierung ist abgelaufen oder ungültig. Bitte versuche es noch einmal.",
       "error_assigned": "Diese Telefonnummer wird bereits von einem anderen Benutzer verwendet. Bitte versuche es mit einer anderen Telefonnummer.",
       "error_cooldown": "Du hast die maximale Anzahl an Versuchen erreicht. Bitte warte mindestens {0} Minuten, bevor du es erneut versuchst.",

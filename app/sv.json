@@ -766,7 +766,6 @@
       "code_sent": "En kod har skickats till ditt telefonnummer. Ange den för att verifiera ditt konto!",
       "country_code": "Landskod",
       "error_402": "Du kan inte verifiera kontot med ett tillfälligt telefonnummer.",
-      "error_403": "Det här telefonnumret används redan av en annan användare. Om du tror att det är fel kan du kontakta oss på {0}.",
       "error_404": "Verifieringsförsöket har löpt ut eller är ogiltigt. Försök igen.",
       "error_assigned": "Det här telefonnumret är redan knutet till en annan användare. Använd ett annat telefonnummer.",
       "error_cooldown": "Du har försökt för många gånger. Vänta minst {0} minuter innan du försöker igen.",

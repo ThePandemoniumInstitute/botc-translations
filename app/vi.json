@@ -587,7 +587,6 @@
       "code_sent": "Một mã đã được gửi đến số điện thoại của bạn, hãy nhập nó để xác thực tài khoản của bạn!",
       "country_code": "Mã Quốc Gia",
       "error_402": "Số điện thoại dùng một lần không thể dùng cho xác thực tài khoản.",
-      "error_403": "Số điện thoại này đã được dùng bời người dùng khác. Nếu bạn nghĩ là không đúng, hãy liên lạc với chúng tôi tại {0}.",
       "error_404": "Lần xác thực này đã hết hạn hoặc không hợp lệ. Hãy thử lại.",
       "error_assigned": "Số điện thoại này đã được liên kết với người dùng khác, hãy dùng một số điện thoại khác.",
       "error_cooldown": "Bạn đã đạt đến giới hạn số lần thử. Hãy đợi ít nhất {0} phút trước khi thử lại.",

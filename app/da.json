@@ -695,7 +695,6 @@
       "code_sent": "En kode er blevet sendt til dit telefonnummer. Indtast det for at bekræfte din konto!",
       "country_code": "Landekode",
       "error_402": "Engangstelefonnumre kan ikke bruges til at bekræfte en konto.",
-      "error_403": "Dit telefonnummer bliver allerede brugt af en anden bruger. Hvis du tror dette er forkert, kontakt os ved {0}.",
       "error_404": "Bekræftelsesforsøget er udløbet eller ugyldigt. Prøv igen.",
       "error_assigned": "Dette telefonnummer bruges allerede af en anden bruger. Brug et andet telefonnummer.",
       "error_cooldown": "Du har nået det maksimale antal forsøg. Vent mindst {0} minutter før du prøver igen.",

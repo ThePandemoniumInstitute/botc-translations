@@ -575,7 +575,6 @@
       "code_sent": "Na vaše telefonní číslo byl zaslán kód, zadejte jej prosím pro ověření účtu!",
       "country_code": "Kód země",
       "error_402": "Jednorázová telefonní čísla nelze použít k ověření účtu.",
-      "error_403": "Toto telefonní číslo již používá jiný uživatel. Pokud se domníváte, že se jedná o omyl, kontaktujte nás prosím na {0}.",
       "error_404": "Pokus o ověření vypršel nebo je neplatný. Zkuste to znovu.",
       "error_assigned": "Toto telefonní číslo je již přiděleno jinému uživateli, použijte prosím jiné telefonní číslo.",
       "error_cooldown": "Dosáhli jste maximálního počtu pokusů. Před dalším pokusem počkejte alespoň {0} minut.",

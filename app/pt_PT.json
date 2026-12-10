@@ -582,7 +582,6 @@
       "code_sent": "O código foi enviado para o teu número de telefone, por favor insere-o para verificar a tua conta!",
       "country_code": "Código de País",
       "error_402": "Número de telefone descartáveis não podem ser usados para verificação de conta.",
-      "error_403": "Este número de telefone já está a ser usado por um utilizador diference. Se pensas que isto está errado, contacta-nos em {0}.",
       "error_404": "Esta tentativa de verificação expirou ou é inválida. Por favor tentar novamente.",
       "error_assigned": "Este número de telefone já está a ser usado por outro utilizador, por favor usa um número de telefone diferente.",
       "error_cooldown": "Chegaste ao número máximo de tentativas. Por favor espera pelo menos {0} minutos antes de tentar novamente.",

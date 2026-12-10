@@ -766,7 +766,6 @@
       "code_sent": "En kode har blitt sendt til ditt telefonnummer, skriv det inn for å bekrefte din konto!",
       "country_code": "Landskode",
       "error_402": "Midlertidige telefonnummer kan ikke brukes for å bekrefte konto.",
-      "error_403": "Dette telefonnummeret brukes av en annen bruker. Hvis du tror dette er feil, kontakt oss på {0}.",
       "error_404": "Bekreftelsesforsøket er utløpt eller ugyldig. Prøv på nytt.",
       "error_assigned": "Dette telefonnummeret brukes allerede av en annen bruker, bruk et annet telefonnummer.",
       "error_cooldown": "Du har forsøkt for mange ganger. Vent minst {0} minutter før du prøver igjen.",

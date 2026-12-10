@@ -571,7 +571,6 @@
       "code_sent": "Un codice è stato inviato al tuo numero di telefono, per favore inseriscilo per verificare il tuo account!",
       "country_code": "Codice Paese",
       "error_402": "I numeri di telefono temporanei non possono essere utilizzati per la verifica account.",
-      "error_403": "Questo numero di telefono è già in uso con un utente diverso. Se pensi che questo sia un errore, contattaci al {0}.",
       "error_404": "Il tentativo di verifica è scaduto o non è valido. Per favore ritenta.",
       "error_assigned": "Questo numero di telefono è già assegnato a un altro utente, per favore usa un numero di telefono diverso.",
       "error_cooldown": "Hai raggiunto il numero massimo di tentativi. Per favore attendi almeno {0} minuti prima di provare di nuovo.",

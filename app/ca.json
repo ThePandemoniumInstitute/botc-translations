@@ -766,7 +766,6 @@
       "code_sent": "S’ha enviat un codi al número de telèfon. Introduïu-lo per a verificar el compte.",
       "country_code": "Codi de país",
       "error_402": "No es poden fer servir números de telèfon d’un sol ús per a verificar el compte.",
-      "error_403": "Un altre usuari ja fa servir aquest número de telèfon. Si creieu que no és correcte, contacteu amb nosaltres a {0}.",
       "error_404": "L’intent de verificació ha caducat o no és vàlid. Torneu-ho a provar.",
       "error_assigned": "Aquest número de telèfon ja està assignat a un altre usuari. Feu servir un número diferent.",
       "error_cooldown": "Heu arribat al nombre màxim d’intents. Espereu almenys {0} minuts abans de tornar-ho a provar.",

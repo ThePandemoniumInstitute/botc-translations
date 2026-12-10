@@ -613,7 +613,6 @@
       "code_sent": "Een code is verstuurd naar je mobiele nummer, voer in om je account te verifiëren!",
       "country_code": "Landcode",
       "error_402": "Wegwerp telefoonnummers kunnen niet gebruikt worden voor account verificatie.",
-      "error_403": "Dit telefoonnummer is al in gebruik bij een andere gebruiker. Als je denkt dat dit niet klopt, neem dan contact met ons op {0}.",
       "error_404": "De verificatie is vervallen of ongeldig. Probeer opnieuw.",
       "error_assigned": "Dit telefoonnummer is al in gebruik bij een andere gebruiker, gebruik een ander nummer.",
       "error_cooldown": "Je hebt het maximaal aantal pogingen bereikt. Wacht ten minste {0} minuten voor je het opnieuw probeert.",

@@ -766,7 +766,6 @@
       "code_sent": "Koodi on lähetetty puhelinnumeroosi, anna se vahvistaaksesi tilisi!",
       "country_code": "Maakoodi",
       "error_402": "Kertakäyttöisiä puhelinnumeroita ei voi käyttää tilin vahvistamiseen.",
-      "error_403": "Tätä puhelinnumeroa käyttää jo toinen käyttäjä. Jos uskot tämän olevan virhe, ota meihin yhteyttä osoitteeseen {0}.",
       "error_404": "Vahvistusyritys on vanhentunut tai virheellinen. Yritä uudelleen.",
       "error_assigned": "Tämä puhelinnumero on jo määritetty toiselle käyttäjälle, käytä toista puhelinnumeroa.",
       "error_cooldown": "Olet saavuttanut yritysten enimmäismäärän. Odota vähintään {0} minuuttia ennen kuin yrität uudelleen.",

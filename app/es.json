@@ -628,7 +628,6 @@
       "code_sent": "Se ha enviado un código a tu número de teléfono, ¡introdúcelo para verificar tu cuenta!",
       "country_code": "Código de país",
       "error_402": "No se pueden utilizar números de teléfono desechables para verificar la cuenta.",
-      "error_403": "Este número de teléfono ya está en uso por otro usuario. Si crees que esto es un error, contáctanos a través de {0}.",
       "error_404": "Este intento de verificación ha caducado o no es válido. Vuelve a intentarlo.",
       "error_assigned": "Este número de teléfono ya está asignado a otro usuario. Utiliza otro número de teléfono.",
       "error_cooldown": "Has alcanzado el número máximo de intentos. Espera al menos {0} minutos antes volver a intentarlo.",

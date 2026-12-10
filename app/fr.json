@@ -711,7 +711,6 @@
       "code_sent": "Un code a été envoyé à votre numéro de téléphone, veuillez s'il vous plaît le renseigner afin de vérifier votre compte !",
       "country_code": "Code Pays",
       "error_402": "Les numéros de téléphone temporaires ne peuvent pas être utilisés pour la vérification de compte.",
-      "error_403": "Ce numéro de téléphone est déjà utilisé par un autre utilisateur. Si vous pensez qu'il s'agit d'une erreur, veuillez s'il vous plaît nous contacter à {0}.",
       "error_404": "Cette tentative de vérification a expiré ou est invalide. Veuillez réessayer.",
       "error_assigned": "Ce numéro de téléphone est déjà attribué à un autre utilisateur, veuillez s'il vous plaît utiliser un autre numéro de téléphone.",
       "error_cooldown": "Vous avez atteint le nombre maximal de tentatives. Veuillez attendre au moins {0} minutes avant de réessayer.",
