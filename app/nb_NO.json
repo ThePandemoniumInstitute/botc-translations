@@ -995,7 +995,7 @@
       "error_captcha": "Fullfør captchaen",
       "error_password": "Passordene er ikke like",
       "login": "Logg inn",
-      "login_with": "Logg in med {0}",
+      "login_with": "Logg inn med {0}",
       "password": "Passord",
       "password_confirm": "Passord Bekreftelse",
       "password_reset": "Instruksjoner for å nullstille passordet ditt har blitt sendt til din e-postadresse.",
