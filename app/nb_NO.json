@@ -745,7 +745,7 @@
       "grimoire_access_revoke": "Fjern Svarteboktilgang",
       "loading": "Laster inn bruker…",
       "prompt_kick": "Vil du virkelig fjerne {0} fra denne spilløkten?",
-      "prompt_st": "Vil du virkelig gjøre {0} til en Forteller? \nHvis hen godtar denne forespørselen, vil de ha full tilgang som Forteller og tilgang til Svarteboken.",
+      "prompt_st": "Vil du virkelig gjøre {0} til en Forteller? \nHvis de godtar denne forespørselen, vil de ha full tilgang som Forteller og tilgang til Svarteboken.",
       "title": "Brukerprofil"
     },
     "users": {
