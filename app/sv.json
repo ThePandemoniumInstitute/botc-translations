@@ -241,7 +241,8 @@
         "server_title": "Spelserver frånkopplad",
         "session": "Det gick inte att skapa session",
         "session_banned": "Du är bannad.",
-        "session_full": "Den här sessionen har redan 25 användare.",
+        "session_email": "Du måste verifiera din e-postadress innan du kan gå med i spelsessioner.",
+        "session_full": "Den här sessionen har redan 25 gratisanvändare.",
         "session_general": "Det gick inte att ansluta till sessionen.",
         "session_join": "Du kan inte gå med i den här sessionen",
         "session_locked": "Den här sessionen är låst.\nEndast sittande spelare och berättare får gå med.",
@@ -772,13 +773,18 @@
       "error_other": "Något gick fel: {0}. Försök igen.",
       "error_pending": "Fel kod. Försök igen.",
       "error_restart": "Du har försökt för många gånger. Ange ditt telefonnummer igen.",
+      "error_too_new": "För att förhindra missbruk är telefonverifiering endast möjligt för konton som är minst 3 dagar gamla eller har fullbordat 3 partier. Försök igen senare.",
+      "error_unavailable": "Telefonverifiering är inte tillgängligt just nu. Försök igen senare.",
+      "error_unverified": "Verifiera din e-postadress innan du verifierar ditt telefonnummer.",
       "phone": "Telefonnummer",
       "success": "Verifieringen är klar! Nu kan du stänga det här fönstret.",
       "text_body": "Vi använder sms-verifiering för konton som går med i {0} för att hjälpa till att skydda den livliga och respektfulla gemenskap som gör Blood on the Clocktower så speciellt. De flesta spelare bidrar redan till en fantastisk kultur, men med sms-verifiering kan vi snabbt åtgärda eventuella störningar av spelupplevelsen. Privata sessioner påverkas inte.",
       "text_body2": "öppna sessioner",
       "text_footer": "Telefonnumren lagras krypterat och kan inte läsas av andra.",
       "text_title": "Varför behövs detta?",
-      "title": "Kontoverifiering"
+      "title": "Kontoverifiering",
+      "too_new": "För att förhindra missbruk är telefonverifiering endast möjligt för konton som är minst 48 timmar gamla. Försök igen om {0}.",
+      "too_new_hours": "1 timme|{n} timmar"
     },
     "votehistory": {
       "clear": "Rensa röstningshistoriken",
@@ -1032,6 +1038,7 @@
       "email_success": "E-postmeddelande skickat.",
       "error_429": "Vänta minst {0} sekunder innan du försöker igen.",
       "error_disposable": "Du kan inte verifiera kontot med en tillfällig e-postadress.",
+      "error_no_code": "Den här koden är inte längre giltig. Begär en ny kod.",
       "error_verified": "Du är redan verifierad",
       "error_wrong": "Fel kod – försök igen.",
       "link": "Du kan ändra den här."
