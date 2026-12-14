@@ -228,7 +228,8 @@
         "server_title": "Serveur de Jeu Déconnecté",
         "session": "Erreur lors de la création d'une partie",
         "session_banned": "Vous êtes banni·e.",
-        "session_full": "Cette partie compte déjà 25 utilisateurs.",
+        "session_email": "Vous devez confirmer votre adresse e-mail avant de pouvoir rejoindre des parties.",
+        "session_full": "Cette session compte déjà 25 utilisateurs gratuits.",
         "session_general": "Erreur lors de la connexion à la session.",
         "session_join": "Impossible de rejoindre la session",
         "session_locked": "La partie a été verrouillée.\nSeuls les Joueurs assis et les Conteuses peuvent la rejoindre.",
@@ -717,13 +718,18 @@
       "error_other": "Quelque chose s'est mal passé : {0}. Veuillez réessayer.",
       "error_pending": "Code incorrect. Veuillez réessayer.",
       "error_restart": "Vous avez atteint le nombre maximum de tentatives. Veuillez à nouveau insérer votre numéro de téléphone.",
+      "error_too_new": "Pour éviter les abus, la vérification par téléphone est réservée aux comptes créés depuis au moins 3 jours ou ayant terminé 3 parties. Veuillez réessayer plus tard.",
+      "error_unavailable": "La vérification par téléphone est temporairement indisponible. Veuillez réessayer plus tard.",
+      "error_unverified": "Veuillez confirmer votre adresse e-mail avant de vérifier votre numéro de téléphone.",
       "phone": "Numéro de Téléphone",
       "success": "Vérification réussie ! Vous pouvez à présent fermer cette fenêtre.",
       "text_body": "Nous mettons en place la vérification par SMS pour les comptes rejoignant {0} afin de conserver l'aspect vivant et respectueux de la communauté qui rend Blood on the Clocktower si spécial. Alors qu'une grande majorité des joueurs contribuent déjà à une culture saine et agréable, cette vérification nous permet de prendre des mesures rapides et appropriées lorsque l'expérience de jeu est entachée. Les parties privées ne sont pas concernées.",
       "text_body2": "parties publiques",
       "text_footer": "Les numéros de téléphone sont stockés de manière irrécupérable.",
       "text_title": "Pourquoi est-ce nécessaire ?",
-      "title": "Vérification de compte"
+      "title": "Vérification de compte",
+      "too_new": "Pour éviter les abus, la vérification par téléphone est réservée aux comptes créés depuis au moins 48 heures. Veuillez réessayer dans {0}.",
+      "too_new_hours": "1 heure|{n} heures"
     },
     "votehistory": {
       "clear": "Effacer l’historique des votes",
@@ -962,6 +968,7 @@
       "email_success": "E-mail envoyé avec succès.",
       "error_429": "Veuillez patienter au moins {0} secondes avant de réessayer.",
       "error_disposable": "Les adresses e-mail jetables ne peuvent pas être utilisées pour la vérification du compte.",
+      "error_no_code": "Ce code n’est plus valide. Veuillez en demander un nouveau.",
       "error_verified": "Déjà vérifié",
       "error_wrong": "Code incorrect, veuillez réessayer.",
       "link": "Vous pouvez le changer ici."
