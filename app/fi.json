@@ -778,7 +778,8 @@
       "text_body2": "julkipeleihin",
       "text_footer": "Puhelinnumerot tallennetaan palauttamattomalla tavalla.",
       "text_title": "Miksi tätä tarvitaan?",
-      "title": "Tilin vahvistus"
+      "title": "Tilin vahvistus",
+      "too_new_hours": "1 tunti|{n} tuntia"
     },
     "votehistory": {
       "clear": "Nollaa äänestyshistoria",
