@@ -698,7 +698,7 @@
       "grimoire": "Svarteboken",
       "message": "Melding:",
       "player": "Spiller",
-      "player_text": "Velg en spiller ved å klikke på deres brikke i Svarteboken.",
+      "player_text": "Velg en spiller ved å klikke på brikken dens i Svarteboken.",
       "prompt_custom_placeholder": "Egen melding",
       "prompt_custom_player": "Hva vil du spørre Fortelleren om?",
       "prompt_custom_st": "Hva vil du fortelle spilleren?",
