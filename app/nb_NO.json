@@ -206,7 +206,7 @@
         "eyes_close": "Kan ikke lukke øynene",
         "eyes_open": "Kan ikke åpne øynene",
         "friend_add_text": "Denne brukeren kunne ikke bli lagt til vennelisten din. Årsak: {0}",
-        "friend_duplicate_text": "Du er allerede venner med denne brukeren eller så har du allerede sendt en venneforespørsel.",
+        "friend_duplicate_text": "Denne brukeren er allerede på din venne-/venneforespørselsliste.",
         "friend_text": "Oppdatering av vennelisten din feilet.",
         "friend_title": "Feil under oppdatering av venneliste",
         "generic": "En feil har oppstått",
