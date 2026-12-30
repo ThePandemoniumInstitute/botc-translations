@@ -1077,9 +1077,9 @@
       "other": "Jeżeli Demon zabił Mędrca, obudź Mędrca i wskaż 2 graczy, z których 1 jest Demonem."
     },
     "sailor": {
-      "ability": "Każdej nocy wybierz gracza: jeden z was jest pijany do zmierzchu. Nie możesz umrzeć.",
+      "ability": "Każdej nocy wybierz żywego gracza: jeden z was jest pijany do zmierzchu. Nie możesz umrzeć.",
       "first": "Żeglarz wybiera żywego gracza. :reminder:",
-      "flavor": "Przepiję któregokolwiek z was pod stół! Ty! Gaduło! Myślisz, że dasz mi radę? Nie? A ty, babciu? Próbowałaś kiedyś korzennego rumu od starego McKilly’ego? Gwarantuję, że wyrosną ci po tym włosy na klacie! Wskakuj na pokład, ej!",
+      "flavor": "Przepiję każdego z was pod stół! Ty! Gaduło! Myślisz, że dasz mi radę? Nie? A ty, babciu? Próbowałaś kiedyś korzennego rumu od starego McKilly’ego? Gwarantuję, że wyrosną ci po tym włosy na klacie! Wskakuj na pokład, ej!",
       "name": "Żeglarz",
       "other": "Żeglarz wybiera żywego gracza. :reminder:"
     },
